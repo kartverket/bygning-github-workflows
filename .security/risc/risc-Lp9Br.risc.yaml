@@ -1,61 +1,61 @@
-schemaVersion: ENC[AES256_GCM,data:sQkp,iv:jiWoB/w/mEXP+KjPne1u8AOQQQrjU7jgeJ0xv1UI/X4=,tag:SAsezRI/9DG/Wfvi0hDSew==,type:str]
-title: ENC[AES256_GCM,data:pvFiP9ccYFOMhf+pjYtSYGPpA6CEyTeJMr3dRp1j5ICr0oZ1NYfDp8p7c0VBA+zn5pbVnHlMb0fYs4Ws+l3JDqwa6T5VW7U8PrINGUs9hU9fKhmX,iv:sDZ3ya8yvznZs0hmSQotRlFSkb6LVkOwCqhmfsaDNgg=,tag:6FipMoP7z4HK6o/InRZChA==,type:str]
+schemaVersion: ENC[AES256_GCM,data:/rc0,iv:rG2P+TVQIxxrqWDK4vn4PiHcShhg58CPUKejLeRMu3I=,tag:SxsvZGFwk5f+ftzD7u/kfw==,type:str]
+title: ENC[AES256_GCM,data:uQP3xghjCWz7n678UMhmFcZTLLbcVFQsomOSIFE0wiSPwpJbHSTrxCcL1k5+XHdTpF0jxAzysQtdFiw5W93SWK09w2Ssuk5qvAgae49V/gayrC0u,iv:CG7EbWdqveHUtKUFyOuQv0zp8ji2NWOvr10+WC7dYUQ=,tag:7Wwk/HVsMWrflgeSQJLOkQ==,type:str]
 scope: ""
 scenarios:
-    - title: ENC[AES256_GCM,data:TIb1hk3VEmOhgMWcJQ5M40j3CZVjar9gGnpbIKSbXoqqDr+Y88bTubbS6+CRN5h4QGtct5o8dkhSbrD/JT21XOzqwdKV+83ZfVGhDX7RZ7FZHRgV,iv:2yiXmC1YN/7etZfqGXRZT65Zy1Q3xyBWklFjr7SgdbA=,tag:rd9g/RwlAkG/EVZUs46cyw==,type:str]
+    - title: ENC[AES256_GCM,data:7mbjkmLufxuNgaK5aR+u69k/vDODmH7aUlIwUsvYBsg3W3jMsNVuyI771prvcXa4bKxZLa8zL7ZYEqf8i88bHrvfu6apEzNikzCBgV2gOjUc+A==,iv:9GS0TVxEi0bnFmcoJeDZk+JA/F+g4ks/ilNRvOxXPnA=,tag:ZjcGAbWODLoV9dBqFP8zXw==,type:str]
       scenario:
-        ID: ENC[AES256_GCM,data:opcYLwI=,iv:4OkL6vBGfq6lXbB4+Sn7ySaN4U3XGhO4eWm3vELnSIU=,tag:uLbqwgZKjTDYOmMUz2XONg==,type:str]
+        ID: ENC[AES256_GCM,data:meVyaIc=,iv:9Q1B1vFmxo8qdgjYiRv+kJ/cwxU7XxPX+mM92JRioVA=,tag:FNNL4rrQ2D8bLrt4mjm8bw==,type:str]
         description: ""
         threatActors: []
         vulnerabilities: []
         risk:
             summary: ""
-            probability: ENC[AES256_GCM,data:wd6Eqf1G,iv:dIyv0c+kooYrdRZJhlraH1La2juCqaJ/6XscpjvHLcQ=,tag:oXZbL/5/+CHsTk1XT8X50w==,type:float]
-            consequence: ENC[AES256_GCM,data:wBE/CA==,iv:cTrqUkpLPeFUpACd70+WkhOzjElfNBQJpjuza9cEQzY=,tag:m57Mi2DQsvYecQviueUhrg==,type:int]
+            probability: ENC[AES256_GCM,data:LZrEDtWY,iv:E1w/eNmzZNMqdaLCKWCQP63yeqDxclWZekL0PSCltEg=,tag:5jyzijUycYZW/O67lwOrXA==,type:float]
+            consequence: ENC[AES256_GCM,data:FqGniw==,iv:vlGmGAtIcDdc8OMLf1OLzvT04JDBqT73aYZo5LsmqYA=,tag:9Wg3L09KeKLTzZxIaNqxqA==,type:int]
         actions: []
         remainingRisk:
             summary: ""
-            probability: ENC[AES256_GCM,data:5FEvFJDU,iv:lEkYgbC36aLFHohk84zpR6YBYLmvLfQ1nTbsk15+vks=,tag:PGpxsbcq2SLWtWEofLet7Q==,type:float]
-            consequence: ENC[AES256_GCM,data:cQnbmg==,iv:KEHyqed6b8qbfZA6O7m3LO27rp5UzNc48s/DHFHp+vk=,tag:Al59dbwEi3/QtjD88Dy91w==,type:int]
+            probability: ENC[AES256_GCM,data:j9NIJeCa,iv:bskABcaxtkfFEl1QMcER8TsQQok2auVVBOmVvCeShNQ=,tag:RFMVhmTRgtEwj7YnuQxWbw==,type:float]
+            consequence: ENC[AES256_GCM,data:dKsEHA==,iv:HGg5AFc5jzznBHW0dTy5DIyIRisiuYKTo70hcyBM7rs=,tag:+swFl4Y2NVdoH9X3s6UFeg==,type:int]
 sops:
     key_groups:
         - age:
             - enc: |
                 -----BEGIN AGE ENCRYPTED FILE-----
-                YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmQTJBbXFnTjgyR2VxK2Fu
-                U1NFZzFUV3c3dy9CWFUvNEk3TE5ubDc1Umw4CjRLdHg3NGFJV29BZWpLekJGSU80
-                dEhVcThmc0l2WWErNDJvQlJxWVF6ODAKLS0tIFZmSlJ1WkNtNmlLNlFuUUxhSmRB
-                YjR4UU5mcDVGNWdBU0ZrR2pLekJtdUUKTB2k13AgBemVKa5z/ocW/uDekHflvszl
-                o55f6BK3szGsaveCHdAss2uVXuUnWQoCmr0zpEDd5hwwq3HXSwkprsE=
+                YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBIRDJJVlBvU3MzdFdsM1Bu
+                VkI4U0loRzV3SUF4cFR2cXQ1YkRuS3IxWFJnCjhZQkxETXZKSHZ6ZWN5cTRhSmtG
+                em1QZnl6WS9JT0w0UlgvaWhYZ0NuYzgKLS0tIHBCb3EvZHdkME9iMjZFMFhJYzR4
+                N0VhRHp0RlJnakZvaVJIRlJ2QjJUek0KHt1Z2xrwB798Dqe65iKyXrmUKcBss6zr
+                zFA78kYHSiEe3Nf7ybbH5fawT/RXe/Zd8MOrS6+1iLsM4roucDfHMF4=
                 -----END AGE ENCRYPTED FILE-----
               recipient: age145s860ux96jvx6d7nwvzar588qjmgv5p47sp6nmmt2jnmhqh4scqcuk0mg
           gcp_kms:
-            - created_at: "2026-09-11T06:34:55Z"
-              enc: CiQAs43sYLt8EkKI+4PDSPUea/VhCOFRYNAJ8cLwGgNk4VcZmw4SSgApoX6s8d+NB9MyTKwNwVEFJ8CJ5mZYEsacaZeCT54jUmxldk9tgknxhO1lL4NQL8syL6eo0zfWruLgL6QqxvZljSEBVynzRhK7
+            - created_at: "2026-12-03T12:27:11Z"
+              enc: CiQAs43sYC6VBUmYo4zXM6XzFgF8Amy79vhmMXROP9YupVk9LqESSgApoX6smgnrXeAoB7X4dAXRHckRkNKWBmqs5uww7ppY0VAmoNLr3zFXvUAljJOepQGKyrFNuXEhrDeZpwOzJ7+zZFOHS/j0SHGO
               resource_id: projects/mat-brukeradmin-prod-482b/locations/europe-north1/keyRings/mat-brukeradmin-risc-key-ring/cryptoKeys/mat-brukeradmin-risc-crypto-key
           hc_vault: []
         - age:
             - enc: |
                 -----BEGIN AGE ENCRYPTED FILE-----
-                YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBPU1p4V0FPSmdIOHl1RjQ5
-                c211ZFQ4b3dRTDNmbE9ZMi91WXBvYXdVeG5rCjRlYWM2MFFicnJIN0N3Q2pab2Vs
-                eXZweGhPR3dwQy8xdEFXTDRtWVFiN0EKLS0tIDZyVXFic1lNV1AvQzRlc2xiN0Ja
-                cHNQdmZITC9NeFVoWmY4b0dRNU4yYzQKC8m0PrhjQGm6PEbI26fhCovGyEpcSlyK
-                QCmG1SpBYFONsPUMeLrHRkt0viCGfCgLYGfQKjpT2HtSBUfwqWN0zqc=
+                YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBpM2l4VFFhMjMvNVNkVGs4
+                MFUxb1kxRVMwcTJnb0dVdk9sWGhid3pGQUFFCnlzdXZveGM2bmhzTUdOOU9DN1Ny
+                SjJTeGMrYVYvVCt3VVFNOGpEUm0wM1kKLS0tIDV0MmFCd2RCZ1FHVTRMeWs0YTUy
+                R0pOVERiSXJ2d1MyejkwekZ2bmh0dXcKpzlEWMImUVe6dzL5p2erFEpuaEGcMfTS
+                qupi34qW5S2gevOGvI/tfk8C5x5EeQa/r4XolMh5qY5ywNGDiurNtMY=
                 -----END AGE ENCRYPTED FILE-----
               recipient: age18e0t6ve0vdxqzzjt7rxf0r6vzc37fhs5cad2qz40r02c3spzgvvq8uxz23
             - enc: |
                 -----BEGIN AGE ENCRYPTED FILE-----
-                YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTYnZSVVptN1pjVFdnMExI
-                UTUwZWg3Y2VsUExuVWovcGtEQmJwRmxFWEY0CkVoZ3NXamZnMmhSMzE1czJ0dGJk
-                ZjltRE9lQXBteVBPWm0rYTNWQm1wdFUKLS0tIEdHU01DWFd5cGVjV0ZralJjMnlT
-                WUIxc2FpemFBY0poNlc4OUs3TEdUR3MK3BB/NwnyrTjByYvwTN1rWFRZKOPscozc
-                flYO4I8m8QqyINB7nmwO0waWoJw2Gmhi0Af1BX8KKVtdBUeLkFkN3mY=
+                YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBzUzN3ZUhhTlUvRzQ2Sk9s
+                TzVSYXRpNTVReWtveTd4MFJRRWtsVFNjMFRVCnEvQ2x1d0RGQWxUeXpmL2RvQy8v
+                T0NpREwwMlJWbGVrZDhtVWFHR1FBVHMKLS0tIG91RHVSL3NMdmw2b1ZqK0pxcWVJ
+                cDFnb2RWdTA5TkhGbERkT0NiYlY5UjAKWxmcxI3tVeHT/YOA0wWyzYwfFZI0OHOk
+                I68Hd+u4Z3Z8CmcULHWRCYBBh9sEmq82W8zNvhr/KQBaU/ug/0kGazM=
                 -----END AGE ENCRYPTED FILE-----
               recipient: age1kjpgclkjev08aa8l2uy277gn0cngrkrkazt240405ezqywkm5axqt3d3tq
           hc_vault: []
-    lastmodified: "2026-09-11T06:34:55Z"
-    mac: ENC[AES256_GCM,data:zN1HvEmsLcRwVmQ0idQyWltsHUME4h9K0Pn7Tm5sONzm1gsmEvHwalVAwWLES9MosUN3CVlM5u6l8BPWSR52vRutGdvh1h20GmIZHzbiei2UyEH/8bJ/clSikHdU4Bx85oou07k37BXZmc1DcEjSBcVIVJKTjHM1zESywWd5MSA=,iv:9tNeQL7xSUxPO9w/Hveycs8QwU15CbcKkWLFmO7YJOE=,tag:BjRiWXeyPbWhCA3EfmG1hw==,type:str]
+    lastmodified: "2026-12-03T12:27:12Z"
+    mac: ENC[AES256_GCM,data:yDU5VKExcFJDvFVJlqBKDzfBV2MKRhMChtuTZ0OVaHlrlT2FoNhwiSnrbd65szKCyncJl6j8HtheB9eTjLQiUqCbaiLaM0eY9iOVEF8NNReCLqoqAJffn9X61kBuh5Qct1ipFYkJJmZwl6YSF5zXE6NY3Se3vr80h8l4gcB7Vy8=,iv:cWtn4OwKtLRwaJGqGKqKdMlpv6cuwLNffsH+8XXcQs4=,tag:fIM0E6njoZJWc6SZ4fK97g==,type:str]
     shamir_threshold: 2
     unencrypted_regex: ^unencryptedMetadata$
     version: 3.13.3
